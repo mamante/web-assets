@@ -1,16 +1,24 @@
 # Web Assets
 
-Public collection of reusable web graphics maintained by Mike Amante. This repository contains static assets only, not private application code or student records.
+A centralized collection of reusable icons, favicons, and graphics maintained by Mike Amante for educational websites and application development.
 
-## Hall Pass icon
+## Asset Library
 
-| Asset | Format |
+| Project | Assets |
 | --- | --- |
-| [hall-pass/favicon.png](hall-pass/favicon.png) | PNG browser favicon |
-| [hall-pass/favicon.svg](hall-pass/favicon.svg) | Editable SVG source |
+| Room 160 Hall Pass Station | [PNG](hall-pass/favicon.png) · [SVG](hall-pass/favicon.svg) |
+| VEXcode VR Drawing Lab | [PNG](vexcode-vr-drawing-lab/favicon.png) · [32px](vexcode-vr-drawing-lab/favicon-32.png) · [256px](vexcode-vr-drawing-lab/icon-256.png) · [Original](vexcode-vr-drawing-lab/icon-original.png) |
 
-## Hosting (optional)
+## Hosting
 
-Enable GitHub Pages from `main` / `(root)` if a static HTTPS URL is needed. After deployment, verify the PNG opens directly at `https://mamante.github.io/web-assets/hall-pass/favicon.png`. Configure that URL in the private application's `faviconUrl` setting, then redeploy the existing app. Never publish the application source or spreadsheet to host an icon. The URL will work only after Pages deployment succeeds. Use a district-permitted host.
+Static assets are hosted through GitHub Pages:
 
-No license has been selected yet. Do not assume permission to redistribute assets from other sources.
+https://mamante.github.io/web-assets/
+
+## Licensing
+
+No repository-wide license has been selected. Third-party trademarks remain the property of their respective owners.
+
+---
+
+Maintained by [Mike Amante](https://github.com/mamante).
