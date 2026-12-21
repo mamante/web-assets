@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Code to Flow</title>
+  <rect x="12" y="12" width="232" height="232" rx="37" fill="#cbd5e1"/>
+  <rect x="22" y="22" width="212" height="212" rx="30" fill="#fff" stroke="#243140" stroke-width="10"/>
+  <clipPath id="interior"><rect x="27" y="27" width="202" height="202" rx="25"/></clipPath>
+  <path d="M53 29V227 M78 29V227 M103 29V227 M128 29V227 M153 29V227 M178 29V227 M203 29V227 M29 53H227 M29 78H227 M29 103H227 M29 128H227 M29 153H227 M29 178H227 M29 203H227" stroke="#e8edf1" stroke-width="1" clip-path="url(#interior)"/>
+  <g transform="translate(128 128) scale(.94) translate(-138 -134)">
+    <g stroke="#243140" stroke-width="5" fill="#fff" stroke-linejoin="round">
+      <rect x="85" y="40" width="72" height="28" rx="14"/>
+      <rect x="85" y="90" width="72" height="30" rx="2"/>
+      <path d="M121 141 L157 163 L121 185 L85 163 Z"/>
+      <rect x="85" y="202" width="72" height="25" rx="12.5"/>
+    </g>
+    <path d="M121 68V86 M121 120V137 M121 185V199" stroke="#243140" stroke-width="5"/>
+    <path d="M114 79 L121 90 L128 79 Z M114 130 L121 141 L128 130 Z M114 192 L121 202 L128 192 Z" fill="#243140"/>
+    <path d="M157 163 H198 V105 H162" fill="none" stroke="#eb262d" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M157 105 L170 97 V113 Z" fill="#eb262d"/>
+  </g>
+</svg>
