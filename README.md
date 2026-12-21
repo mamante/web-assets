@@ -8,6 +8,7 @@ A centralized collection of reusable icons, favicons, and graphics maintained by
 | --- | --- |
 | Room 160 Hall Pass Station | [PNG](hall-pass/favicon.png) · [32px](hall-pass/favicon-32.png) · [256px](hall-pass/icon-256.png) · [1024px](hall-pass/icon-original.png) · [SVG](hall-pass/favicon.svg) |
 | VEXcode VR Drawing Lab | [PNG](vexcode-vr-drawing-lab/favicon.png) · [32px](vexcode-vr-drawing-lab/favicon-32.png) · [256px](vexcode-vr-drawing-lab/icon-256.png) · [Original](vexcode-vr-drawing-lab/icon-original.png) |
+| Block to Flow | [PNG](block-to-flow/favicon.png) · [32px](block-to-flow/favicon-32.png) · [256px](block-to-flow/icon-256.png) · [512px](block-to-flow/icon-512.png) |
 | VEXcode VR Castle Crasher Lab | [PNG](vexcode-vr-castle-crasher-lab/favicon.png) · [32px](vexcode-vr-castle-crasher-lab/favicon-32.png) · [256px](vexcode-vr-castle-crasher-lab/icon-256.png) · [512px](vexcode-vr-castle-crasher-lab/icon-512.png) · [Original](vexcode-vr-castle-crasher-lab/icon-original.png) |
 
 ## Hosting
@@ -24,6 +25,7 @@ This repository contains public static assets only. Application source code, con
 
 ## Related Projects
 
+- [Block to Flow](https://mamante.github.io/block-to-flow/)
 - [VEXcode VR Drawing Lab](https://mamante.github.io/vexcode-vr-drawing-lab/)
 - [VEXcode VR Castle Crasher Lab](https://mamante.github.io/vexcode-vr-castle-crasher-lab/)
 
