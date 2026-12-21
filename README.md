@@ -10,6 +10,7 @@ A centralized collection of reusable icons, favicons, and graphics maintained by
 | VEXcode VR Drawing Lab | [PNG](vexcode-vr-drawing-lab/favicon.png) · [32px](vexcode-vr-drawing-lab/favicon-32.png) · [256px](vexcode-vr-drawing-lab/icon-256.png) · [Original](vexcode-vr-drawing-lab/icon-original.png) |
 | Code to Flow (formerly Block to Flow) | [PNG](block-to-flow/favicon.png) · [32px](block-to-flow/favicon-32.png) · [256px](block-to-flow/icon-256.png) · [512px](block-to-flow/icon-512.png) · [SVG](block-to-flow/icon.svg) |
 | VEXcode VR Castle Crasher Lab | [PNG](vexcode-vr-castle-crasher-lab/favicon.png) · [32px](vexcode-vr-castle-crasher-lab/favicon-32.png) · [256px](vexcode-vr-castle-crasher-lab/icon-256.png) · [512px](vexcode-vr-castle-crasher-lab/icon-512.png) · [Original](vexcode-vr-castle-crasher-lab/icon-original.png) |
+| Personal Launchpad | [PNG](personal-launchpad/favicon.png) · [32px](personal-launchpad/favicon-32.png) · [256px](personal-launchpad/icon-256.png) · [512px](personal-launchpad/icon-512.png) · [ICO](personal-launchpad/favicon.ico) · [Apple touch](personal-launchpad/apple-touch-icon.png) · [SVG](personal-launchpad/icon.svg) |
 
 ## Hosting
 
