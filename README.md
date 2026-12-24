@@ -1,8 +1,10 @@
 # Web Assets
 
-A centralized collection of reusable icons, favicons, and graphics maintained by Mike Amante for educational websites and application development.
+A centralized collection of reusable icons, favicons, and graphics maintained by Mike Amante for educational websites, web tools, mobile applications, and desktop software.
 
 ## Asset Library
+
+### Websites and web tools
 
 | Project | Assets |
 | --- | --- |
@@ -12,6 +14,22 @@ A centralized collection of reusable icons, favicons, and graphics maintained by
 | VEXcode VR Castle Crasher Lab | [PNG](vexcode-vr-castle-crasher-lab/favicon.png) · [32px](vexcode-vr-castle-crasher-lab/favicon-32.png) · [256px](vexcode-vr-castle-crasher-lab/icon-256.png) · [512px](vexcode-vr-castle-crasher-lab/icon-512.png) · [Original](vexcode-vr-castle-crasher-lab/icon-original.png) |
 | Personal Launchpad | [PNG](personal-launchpad/favicon.png) · [32px](personal-launchpad/favicon-32.png) · [256px](personal-launchpad/icon-256.png) · [512px](personal-launchpad/icon-512.png) · [ICO](personal-launchpad/favicon.ico) · [Apple touch](personal-launchpad/apple-touch-icon.png) · [SVG](personal-launchpad/icon.svg) |
 
+### App Inventor mobile applications
+
+| Application | Assets |
+| --- | --- |
+| Jokester | [Original](app-inventor/jokester/icon-original.png) · [512px](app-inventor/jokester/icon-512.png) · [256px](app-inventor/jokester/icon-256.png) · [Favicon](app-inventor/jokester/favicon.png) · [32px](app-inventor/jokester/favicon-32.png) · [Apple touch](app-inventor/jokester/apple-touch-icon.png) |
+| Trail Pal | [Original](app-inventor/trail-pal/icon-original.png) · [512px](app-inventor/trail-pal/icon-512.png) · [256px](app-inventor/trail-pal/icon-256.png) · [Favicon](app-inventor/trail-pal/favicon.png) · [32px](app-inventor/trail-pal/favicon-32.png) · [Apple touch](app-inventor/trail-pal/apple-touch-icon.png) |
+| Word of the Day | [Original](app-inventor/word-of-the-day/icon-original.png) · [512px](app-inventor/word-of-the-day/icon-512.png) · [256px](app-inventor/word-of-the-day/icon-256.png) · [Favicon](app-inventor/word-of-the-day/favicon.png) · [32px](app-inventor/word-of-the-day/favicon-32.png) · [Apple touch](app-inventor/word-of-the-day/apple-touch-icon.png) |
+
+### Desktop applications
+
+| Application | Assets |
+| --- | --- |
+| ForceDeck | [Original](desktop-apps/forcedeck/icon-original.png) · [1024px](desktop-apps/forcedeck/icon-1024.png) · [512px](desktop-apps/forcedeck/icon-512.png) · [256px](desktop-apps/forcedeck/icon-256.png) · [128px](desktop-apps/forcedeck/icon-128.png) · [32px](desktop-apps/forcedeck/favicon-32.png) · [macOS ICNS](desktop-apps/forcedeck/icon.icns) |
+| LumaLight | [Original](desktop-apps/lumalight/icon-original.png) · [1024px](desktop-apps/lumalight/icon-1024.png) · [512px](desktop-apps/lumalight/icon-512.png) · [256px](desktop-apps/lumalight/icon-256.png) · [128px](desktop-apps/lumalight/icon-128.png) · [32px](desktop-apps/lumalight/favicon-32.png) · [macOS ICNS](desktop-apps/lumalight/icon.icns) |
+| RoomPulse | [Original](desktop-apps/roompulse/icon-original.png) · [1024px](desktop-apps/roompulse/icon-1024.png) · [512px](desktop-apps/roompulse/icon-512.png) · [256px](desktop-apps/roompulse/icon-256.png) · [128px](desktop-apps/roompulse/icon-128.png) · [32px](desktop-apps/roompulse/favicon-32.png) · [macOS ICNS](desktop-apps/roompulse/icon.icns) |
+
 ## Hosting
 
 Static assets are hosted through GitHub Pages:
@@ -20,9 +38,9 @@ https://mamante.github.io/web-assets/
 
 ## Asset Organization
 
-Each project has its own directory containing reusable icons and favicons in multiple resolutions. Application-specific graphics remain in their respective project repositories.
+Web projects retain their existing root-level directories to preserve published asset URLs. Mobile app branding is organized under `app-inventor/`, and desktop app branding under `desktop-apps/`, with one directory per application. Original artwork and standardized derivatives are retained together. Application-specific resources that are not intended for public hosting remain in their respective project repositories.
 
-This repository contains public static assets only. Application source code, configuration files, credentials, and student data are not stored here.
+This repository contains public static assets only. Application source code, private configuration files, credentials, signing certificates, provisioning profiles, and student data are not stored here.
 
 ## Related Projects
 
@@ -30,9 +48,15 @@ This repository contains public static assets only. Application source code, con
 - [VEXcode VR Drawing Lab](https://mamante.github.io/vexcode-vr-drawing-lab/)
 - [VEXcode VR Castle Crasher Lab](https://mamante.github.io/vexcode-vr-castle-crasher-lab/)
 
-## Licensing
+## Copyright and asset usage
 
-No repository-wide license has been selected. Third-party trademarks remain the property of their respective owners.
+This repository is public to support static asset hosting and access to project branding. Public availability does not constitute a general license to reuse, redistribute, or modify the artwork.
+
+Copyright in original artwork owned by Mike Amante is reserved. Permission is required for reuse beyond applicable legal exceptions or permissions expressly granted for a particular asset. No repository-wide open-source or Creative Commons license is granted.
+
+Third-party artwork, trademarks, and other materials remain subject to their respective owners’ rights and applicable license terms. Nothing in this policy asserts ownership of third-party material or restricts rights independently granted by its license.
+
+Please contact the maintainer for permission or questions about asset usage.
 
 ---
 
