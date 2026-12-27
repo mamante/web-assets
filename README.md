@@ -19,6 +19,7 @@ A centralized collection of reusable icons, favicons, and graphics maintained by
 | Application | Assets |
 | --- | --- |
 | Jokester | [Original](app-inventor/jokester/icon-original.png) · [512px](app-inventor/jokester/icon-512.png) · [256px](app-inventor/jokester/icon-256.png) · [Favicon](app-inventor/jokester/favicon.png) · [32px](app-inventor/jokester/favicon-32.png) · [Apple touch](app-inventor/jokester/apple-touch-icon.png) |
+| Translate It | [Original](app-inventor/translate-it/icon-original.png) · [512px](app-inventor/translate-it/icon-512.png) · [256px](app-inventor/translate-it/icon-256.png) · [Favicon](app-inventor/translate-it/favicon.png) · [32px](app-inventor/translate-it/favicon-32.png) · [Apple touch](app-inventor/translate-it/apple-touch-icon.png) |
 | Trail Pal | [Original](app-inventor/trail-pal/icon-original.png) · [512px](app-inventor/trail-pal/icon-512.png) · [256px](app-inventor/trail-pal/icon-256.png) · [Favicon](app-inventor/trail-pal/favicon.png) · [32px](app-inventor/trail-pal/favicon-32.png) · [Apple touch](app-inventor/trail-pal/apple-touch-icon.png) |
 | Word of the Day | [Original](app-inventor/word-of-the-day/icon-original.png) · [512px](app-inventor/word-of-the-day/icon-512.png) · [256px](app-inventor/word-of-the-day/icon-256.png) · [Favicon](app-inventor/word-of-the-day/favicon.png) · [32px](app-inventor/word-of-the-day/favicon-32.png) · [Apple touch](app-inventor/word-of-the-day/apple-touch-icon.png) |
 
