@@ -18,6 +18,7 @@ A centralized collection of reusable icons, favicons, and graphics maintained by
 
 | Application | Assets |
 | --- | --- |
+| CurrXchange | [Original](app-inventor/currxchange/icon-original.png) · [512px](app-inventor/currxchange/icon-512.png) · [256px](app-inventor/currxchange/icon-256.png) · [Favicon](app-inventor/currxchange/favicon.png) · [32px](app-inventor/currxchange/favicon-32.png) · [Apple touch](app-inventor/currxchange/apple-touch-icon.png) |
 | Emojinary | [Original](app-inventor/emojinary/icon-original.png) · [512px](app-inventor/emojinary/icon-512.png) · [256px](app-inventor/emojinary/icon-256.png) · [Favicon](app-inventor/emojinary/favicon.png) · [32px](app-inventor/emojinary/favicon-32.png) · [Apple touch](app-inventor/emojinary/apple-touch-icon.png) |
 | Event Logger | [Original](app-inventor/event-logger/icon-original.png) · [512px](app-inventor/event-logger/icon-512.png) · [256px](app-inventor/event-logger/icon-256.png) · [Favicon](app-inventor/event-logger/favicon.png) · [32px](app-inventor/event-logger/favicon-32.png) · [Apple touch](app-inventor/event-logger/apple-touch-icon.png) |
 | InspoFetcher | [Original](app-inventor/inspofetcher/icon-original.png) · [512px](app-inventor/inspofetcher/icon-512.png) · [256px](app-inventor/inspofetcher/icon-256.png) · [Favicon](app-inventor/inspofetcher/favicon.png) · [32px](app-inventor/inspofetcher/favicon-32.png) · [Apple touch](app-inventor/inspofetcher/apple-touch-icon.png) |
